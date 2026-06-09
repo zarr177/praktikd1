@@ -1,0 +1,8 @@
+.zarr-html {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(241, 235, 241);
+    border:2px solid #333;
+    padding: 15px;
+    margin: 20px;
+}

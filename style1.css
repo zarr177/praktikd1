@@ -1,0 +1,5 @@
+/* element selector */
+h2 {color:blueviolet}
+h3 {color:blue}
+/* class selector */
+.class {background-color:yellow; border-radius:10px;}
